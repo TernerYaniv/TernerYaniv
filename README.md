@@ -1,40 +1,49 @@
-<h1 align="center">Yaniv Terner</h1>
-<p align="center"><strong>Electrical Engineer | Physical Design · RTL Design · Verification</strong></p>
-<p align="center"><a href="https://www.linkedin.com/in/yaniv-terner-48557a29a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></p>
+<h1 align="center">Hi 👋, I'm Yaniv Terner</h1>
 
-## About me
-
-B.Sc. Electrical Engineering graduate from Bar-Ilan University, specializing in Nanoelectronics and Optics.
-
-- GPA: 82 | Average above 90 in relevant VLSI / Physical Design courses.
-- Interested in digital hardware, ASIC physical implementation, RTL design and functional verification.
-- Seeking junior engineering opportunities in Physical Design, VLSI, RTL Design and Design Verification.
-
-## Featured projects
-
-| Project | Technical focus |
-| --- | --- |
-| [RISC-V SoC Physical Design](https://github.com/TernerYaniv/RISCV-RTL2GDS) | TSMC 65nm, Cadence Innovus, floorplanning, power planning, placement, CTS, routing and timing closure |
-| [GC-eDRAM — B.Sc. Final Project](https://github.com/TernerYaniv/B.Sc.-Final-Project-GC-eDRAM-DRT) | Memory architecture, data retention time optimization and digital design |
-
-## Technical skills
-
-| Area | Technologies and concepts |
-| --- | --- |
-| Physical Design | Cadence Innovus, RTL-to-GDSII, timing closure, physical verification |
-| Digital Design & Verification | Verilog, SystemVerilog, testbenches, simulation, Cadence SimVision |
-| Hardware & EDA | Cadence Virtuoso, Intel Quartus |
-| Programming & Tools | Python, C++, MATLAB, Linux, Git |
-
-<p>
-<img src="https://img.shields.io/badge/Verilog-374151?style=flat-square" alt="Verilog"/>
-<img src="https://img.shields.io/badge/SystemVerilog-374151?style=flat-square" alt="SystemVerilog"/>
-<img src="https://img.shields.io/badge/Cadence-Innovus-B91C1C?style=flat-square" alt="Innovus"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yaniv-terner-48557a29a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8" alt="LinkedIn Profile"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=TernerYaniv&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
 
-## Contact
+<h3 align="center">B.Sc. Electrical Engineering Graduate @ Bar-Ilan University | Physical Design, RTL & Verification</h3>
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/yaniv-terner-48557a29a/).
+Welcome to my GitHub profile! I'm an Electrical Engineering graduate specializing in Nanoelectronics and Optics, with a strong interest in digital chip design. This portfolio highlights my hands-on work in RTL development, functional verification, memory architectures, and ASIC physical implementation.
+
+## 👨‍💼 About Me
+
+- 🎓 **Education:** **B.Sc. in Electrical Engineering** from **Bar-Ilan University**.
+- 📚 **Academic Performance:** Overall GPA: **82** | Average above **90** in relevant VLSI / Physical Design courses.
+- 💡 **Focus Areas:** Physical Design (RTL-to-GDSII), RTL Design (Verilog / SystemVerilog), Design Verification, and Digital Hardware Architecture.
+- 🚀 **Mission:** To develop reliable and efficient digital hardware through analytical problem-solving, careful implementation, and rigorous verification.
+
+## 🛠️ Hardware & Development Tools
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/Verilog_/_SystemVerilog-000000?style=for-the-badge" alt="Verilog / SystemVerilog" height="40"/>
+  <img src="https://img.shields.io/badge/Cadence_Innovus_/_Virtuoso-E31837?style=for-the-badge" alt="Cadence Tools" height="40"/>
+  <img src="https://img.shields.io/badge/SimVision-E31837?style=for-the-badge" alt="SimVision" height="40"/>
+  <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge" alt="Quartus" height="40"/>
+</p>
+
+## 📂 Featured Projects
+
+* **[RISC-V SoC: Physical Design Implementation](https://github.com/TernerYaniv/RISCV-RTL2GDS):** Physical implementation of a low-power RISC-V SoC using **Cadence Innovus** and **TSMC 65nm** technology.
+    * **Implementation Flow:** Floorplanning, power planning, standard cell placement, clock tree synthesis (CTS), and detailed routing.
+    * **Signoff:** Post-route setup and hold timing closure, with zero reported DRC and connectivity violations.
+
+* **[B.Sc. Final Project: GC-eDRAM DRT Optimization](https://github.com/TernerYaniv/B.Sc.-Final-Project-GC-eDRAM-DRT):** Joint graduation project with Eyal Schiff, focused on optimizing Data Retention Time (DRT) in Gain-Cell embedded DRAM.
+    * **Architecture:** A smart memory controller integrating GC-eDRAM, SRAM, and a lookup table (LUT).
+    * **Objective:** Reduce refresh overhead and improve memory energy efficiency through adaptive memory management.
+
+## 🤝 Let's Connect
+
+I'm actively seeking junior opportunities in **Physical Design, VLSI, RTL Design, and Design Verification**. I'm always interested in discussing digital hardware and chip design.
+
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/yaniv-terner-48557a29a/).
