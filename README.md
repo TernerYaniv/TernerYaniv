@@ -1,51 +1,40 @@
-<h1 align="center">Hi 👋, I'm Yaniv Terner</h1>
+<h1 align="center">Yaniv Terner</h1>
+<p align="center"><strong>Electrical Engineer | Physical Design · RTL Design · Verification</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/yaniv-terner-48557a29a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yaniv-terner-48557a29a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8" alt="LinkedIn Profile"/>
-  </a>
+## About me
+
+B.Sc. Electrical Engineering graduate from Bar-Ilan University, specializing in Nanoelectronics and Optics.
+
+- GPA: 82 | Average above 90 in relevant VLSI / Physical Design courses.
+- Interested in digital hardware, ASIC physical implementation, RTL design and functional verification.
+- Seeking junior engineering opportunities in Physical Design, VLSI, RTL Design and Design Verification.
+
+## Featured projects
+
+| Project | Technical focus |
+| --- | --- |
+| [RISC-V SoC Physical Design](https://github.com/TernerYaniv/RISCV-RTL2GDS) | TSMC 65nm, Cadence Innovus, floorplanning, power planning, placement, CTS, routing and timing closure |
+| [GC-eDRAM — B.Sc. Final Project](https://github.com/TernerYaniv/B.Sc.-Final-Project-GC-eDRAM-DRT) | Memory architecture, data retention time optimization and digital design |
+
+## Technical skills
+
+| Area | Technologies and concepts |
+| --- | --- |
+| Physical Design | Cadence Innovus, RTL-to-GDSII, timing closure, physical verification |
+| Digital Design & Verification | Verilog, SystemVerilog, testbenches, simulation, Cadence SimVision |
+| Hardware & EDA | Cadence Virtuoso, Intel Quartus |
+| Programming & Tools | Python, C++, MATLAB, Linux, Git |
+
+<p>
+<img src="https://img.shields.io/badge/Verilog-374151?style=flat-square" alt="Verilog"/>
+<img src="https://img.shields.io/badge/SystemVerilog-374151?style=flat-square" alt="SystemVerilog"/>
+<img src="https://img.shields.io/badge/Cadence-Innovus-B91C1C?style=flat-square" alt="Innovus"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-<h3 align="center">B.Sc. Electrical Engineering Graduate | Nanoelectronics & Optics</h3>
+## Contact
 
-Welcome to my GitHub profile! I am an Electrical Engineering graduate from Bar-Ilan University with a deep interest in Physical Design, Logic Design, and computer architecture. I use this space to build, experiment, and share my projects in RTL design and hardware engineering.
-
-## 👨‍💼 About Me
-
-- 🎓 **Education:** **B.Sc. in Electrical Engineering** from **Bar-Ilan University** (Specializing in Nanoelectronics and Optics).
-- 💡 **Focus Areas:** Physical Design, RTL-to-GDSII flows, Logic Design, and computer architecture.
-- 🚀 **Mission:** I am a highly motivated and detail-oriented engineer passionate about solving complex challenges—from hardware resource allocation to designing full-scale digital architectures.
-
-## 🛠️ Hardware & Development Tools
-
-<p align="left"> 
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/> 
-  </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/> 
-  </a> 
-  <img src="https://img.shields.io/badge/Verilog-000000?style=for-the-badge&logo=si-five&logoColor=white" alt="Verilog" height="40"/>
-  <img src="https://img.shields.io/badge/Quartus-000000?style=for-the-badge&logo=intel&logoColor=white" alt="Quartus" height="40"/>
-</p>
-
-## 📂 Featured Projects
-
-* **B.Sc. Final Project: GC DRAM and DCDRAM Design:** A comprehensive final project focused on improving Data Retention Time (DRT) and comparing performance architectures against SRAM. 
-* **K5-XBOX Acceleration Platform:** Configuration and development within an FPGA environment utilizing Quartus, Git, and hardware-level integration via UART protocols.
-* **Physical Design & RTL Implementation:** Hands-on experience with complex hardware architecture, focusing on the RTL-to-GDSII flow and optimized logic design.
-
-*(More projects and architectural explorations will be added soon!)*
-
-## 🤝 Let's Connect
-
-I'm always open to discussing technology, chip design, and hardware architecture. Feel free to reach out to me through [LinkedIn](https://www.linkedin.com/in/yaniv-terner-48557a29a/).
-
----
-*Seeking professional opportunities in Physical Design and VLSI engineering.*
+[Connect with me on LinkedIn](https://www.linkedin.com/in/yaniv-terner-48557a29a/).
