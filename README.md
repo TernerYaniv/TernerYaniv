@@ -14,7 +14,6 @@ Welcome to my GitHub profile! I'm an Electrical Engineering graduate specializin
 ## 👨‍💼 About Me
 
 - 🎓 **Education:** **B.Sc. in Electrical Engineering** from **Bar-Ilan University**.
-- 📚 **Academic Performance:** Overall GPA: **82** | Average above **90** in relevant VLSI / Physical Design courses.
 - 💡 **Focus Areas:** Physical Design (RTL-to-GDSII), RTL Design (Verilog / SystemVerilog), Design Verification, and Digital Hardware Architecture.
 - 🚀 **Mission:** To develop reliable and efficient digital hardware through analytical problem-solving, careful implementation, and rigorous verification.
 
