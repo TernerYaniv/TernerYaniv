@@ -29,18 +29,23 @@ Welcome to my GitHub profile! I'm an Electrical Engineering graduate specializin
   <img src="https://img.shields.io/badge/Verilog_/_SystemVerilog-000000?style=for-the-badge" alt="Verilog / SystemVerilog" height="40"/>
   <img src="https://img.shields.io/badge/Cadence_Innovus_/_Virtuoso-E31837?style=for-the-badge" alt="Cadence Tools" height="40"/>
   <img src="https://img.shields.io/badge/SimVision-E31837?style=for-the-badge" alt="SimVision" height="40"/>
+  <img src="https://img.shields.io/badge/Xcelium-E31837?style=for-the-badge" alt="Xcelium" height="40"/>
   <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge" alt="Quartus" height="40"/>
 </p>
 
 ## 📂 Featured Projects
 
-* **[RISC-V SoC: Physical Design Implementation](https://github.com/TernerYaniv/RISCV-RTL2GDS):** Physical implementation of a low-power RISC-V SoC using **Cadence Innovus** and **TSMC 65nm** technology.
-    * **Implementation Flow:** Floorplanning, power planning, standard cell placement, clock tree synthesis (CTS), and detailed routing.
-    * **Signoff:** Post-route setup and hold timing closure, with zero reported DRC and connectivity violations.
+* **[RISC-V SoC: Physical Design Implementation](https://github.com/TernerYaniv/RISCV-RTL2GDS):** Complete physical implementation flow using **Cadence Innovus** and **TSMC 65nm** technology.
+    * **Implementation:** Floorplanning, macro placement, power planning, standard cell placement, CCopt clock tree synthesis (CTS), and detailed routing.
+    * **Signoff:** Positive post-route setup and hold slack, with zero reported DRC and connectivity violations.
 
-* **[B.Sc. Final Project: GC-eDRAM DRT Optimization](https://github.com/TernerYaniv/B.Sc.-Final-Project-GC-eDRAM-DRT):** Joint graduation project with Eyal Schiff, focused on optimizing Data Retention Time (DRT) in Gain-Cell embedded DRAM.
-    * **Architecture:** A smart memory controller integrating GC-eDRAM, SRAM, and a lookup table (LUT).
-    * **Objective:** Reduce refresh overhead and improve memory energy efficiency through adaptive memory management.
+* **[B.Sc. Final Project: GC-eDRAM DRT Optimization](https://github.com/TernerYaniv/BSc-Final-Project-GC-eDRAM):** Joint graduation project with Eyal Schiff, supervised by Roman Golman in Prof. Adam Teman's research group.
+    * **Architecture:** SystemVerilog memory controller integrating a 4096-line GC-eDRAM array, a 512-entry LUT, and SRAM to isolate weak retention cells and reduce refresh overhead.
+    * **Verification:** Behavioral decay modeling, Python-generated statistical DRT distributions, scenario-based testbenches, and SimVision waveform analysis demonstrating correct SRAM bypass after eDRAM data decay.
+
+* **[FIFO8: RTL Design & Verification](https://github.com/TernerYaniv/FIFO8-Design-and-Verification):** A synchronous 64-bit, 8-entry FIFO with hierarchical structural Verilog implementation.
+    * **RTL Design:** Register bank, decoder, multiplexer, and wrap-around pointer counters.
+    * **Verification:** Cycle-by-cycle scoreboard comparison against a behavioral reference model, checking data and status flags under underflow, overflow, simultaneous read/write, and reset scenarios.
 
 ## 🤝 Let's Connect
 
